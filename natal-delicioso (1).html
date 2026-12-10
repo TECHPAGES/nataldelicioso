@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Natal Delicioso — 30 Receitas por R$ 9,99</title>
+  <meta name="description" content="E-book Natal Delicioso: 30 receitas especiais. Por apenas R$ 9,99." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@400;500;600&display=swap" />
+  <style>
+    :root {
+      --cream: #f6f0e6;
+      --cream-deep: #ebe2d2;
+      --ink: #24181b;
+      --muted: #6b5c5f;
+      --wine: #6b2d3c;
+      --wine-deep: #4a1f2a;
+      --forest: #1a3c34;
+      --gold: #c9a227;
+      --gold-soft: #e8d48b;
+      --line: #d8ccba;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: Outfit, system-ui, sans-serif;
+      line-height: 1.55;
+    }
+    a { color: inherit; }
+    header {
+      position: sticky; top: 0; z-index: 2;
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 16px; padding: 12px 20px;
+      background: color-mix(in srgb, var(--cream) 94%, transparent);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    .brand { font-family: Fraunces, serif; color: var(--wine); font-size: 1.15rem; text-decoration: none; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 44px; padding: 0 18px; border-radius: 999px;
+      background: var(--wine); color: var(--cream); text-decoration: none;
+      border: 0; font: inherit; font-weight: 500; cursor: pointer;
+    }
+    .btn.gold { background: var(--gold); color: var(--wine-deep); }
+    .hero { background: var(--wine); color: var(--cream); }
+    .hero-grid, .pay-grid, .cards, .cats {
+      display: grid; gap: 28px;
+    }
+    .hero .wrap, section .wrap { padding: 64px 20px; }
+    h1, h2, h3 { font-family: Fraunces, serif; font-weight: 560; line-height: 1.15; margin: 0; }
+    h1 { font-size: clamp(2rem, 5vw, 3.1rem); margin-top: 10px; }
+    h2 { font-size: 1.9rem; }
+    .kicker { color: var(--gold-soft); font-size: 0.92rem; margin: 0; }
+    .lead { max-width: 34rem; font-size: 1.1rem; color: color-mix(in srgb, var(--cream) 90%, transparent); }
+    .price { font-family: Fraunces, serif; font-size: 3rem; margin: 0; }
+    .price-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px; margin-top: 28px; }
+    .panel, .card, .cat, form {
+      border-radius: 20px; padding: 22px;
+    }
+    .panel { background: var(--wine-deep); border: 1px solid color-mix(in srgb, var(--gold) 40%, transparent); }
+    .panel li, .checks li { margin: 10px 0; }
+    .muted { color: var(--muted); }
+    .cards { grid-template-columns: 1fr; }
+    .card { background: color-mix(in srgb, var(--cream-deep) 70%, white); border: 1px solid var(--line); }
+    .forest { background: var(--forest); color: var(--cream); }
+    .cats { grid-template-columns: 1fr; }
+    .cat { background: var(--cream); color: var(--ink); }
+    .cat h3 { color: var(--wine); }
+    .cat ol { margin: 12px 0 0; padding-left: 1.2rem; color: var(--muted); }
+    form { background: color-mix(in srgb, var(--cream-deep) 75%, white); border: 1px solid var(--line); }
+    label { display: block; margin-top: 14px; font-size: 0.92rem; }
+    input {
+      width: 100%; min-height: 44px; margin-top: 4px; padding: 0 12px;
+      border-radius: 12px; border: 1px solid var(--line); background: var(--cream); font: inherit;
+    }
+    .slot {
+      margin-top: 18px; padding: 14px; border-radius: 12px;
+      border: 1px dashed var(--gold); background: var(--cream);
+    }
+    .full { width: 100%; margin-top: 16px; }
+    .note { color: var(--forest); font-size: 0.92rem; }
+    footer { border-top: 1px solid var(--line); text-align: center; color: var(--muted); padding: 28px 16px; font-size: 0.9rem; }
+    @media (min-width: 800px) {
+      .hero-grid, .pay-grid { grid-template-columns: 1.1fr 0.9fr; align-items: center; }
+      .cards { grid-template-columns: repeat(3, 1fr); }
+      .cats { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#topo">Natal Delicioso</a>
+    <a class="btn" href="#pagamento">Por R$ 9,99</a>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">Edição especial de Natal</p>
+          <h1>30 receitas para um Natal inesquecível</h1>
+          <p class="lead">Pavês, doces para presentear, bolos e os pratos da ceia — com quantidades claras, passo a passo e dicas para acertar e vender.</p>
+          <div class="price-row">
+            <div>
+              <p class="kicker">Por apenas</p>
+              <p class="price">R$ 9,99</p>
+            </div>
+            <a class="btn gold" href="#pagamento">Quero o e-book</a>
+          </div>
+          <p>Arquivo PDF. Você recebe o livro depois da confirmação do pagamento.</p>
+        </div>
+        <aside class="panel">
+          <h2>O que vem no livro</h2>
+          <ul>
+            <li>30 receitas completas, do pavê ao frango assado.</li>
+            <li>Tempo, rendimento, dificuldade e modo de preparo numerado.</li>
+            <li>Seção prática para precificar e montar kits natalinos.</li>
+            <li>Conservação, apresentação e alergênicos em cada receita.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2 style="color:var(--forest)">Feito para a mesa e para a encomenda</h2>
+        <div class="cards" style="margin-top:24px">
+          <article class="card"><h3>Receitas coerentes</h3><p class="muted">Proporções reais, não “a olho”. Dá para repetir e vender o mesmo resultado.</p></article>
+          <article class="card"><h3>Visual de livro</h3><p class="muted">Capa, sumário e páginas pensadas como um livro comercial, não um documento solto.</p></article>
+          <article class="card"><h3>Uso imediato</h3><p class="muted">PDF para ler no celular ou no computador assim que o pagamento for confirmado.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="forest">
+      <div class="wrap">
+        <h2>As 30 receitas</h2>
+        <p>Quatro grupos, do doce da sobremesa ao prato principal da ceia.</p>
+        <div class="cats" style="margin-top:24px">
+          <article class="cat"><h3>Sobremesas natalinas</h3><ol>
+            <li>Pavê de chocolate</li><li>Pavê de morango</li><li>Banoffee</li>
+            <li>Bombom de morango na travessa</li><li>Mousse de maracujá</li>
+            <li>Mousse de chocolate</li><li>Manjar de coco</li>
+            <li>Pudim de leite condensado</li><li>Pudim de panetone</li><li>Bolo red velvet</li>
+          </ol></article>
+          <article class="cat"><h3>Doces e lembrancinhas</h3><ol>
+            <li>Brigadeiro gourmet</li><li>Beijinho natalino</li><li>Morango do amor</li>
+            <li>Barrinhas de chocolate</li><li>Biscoitos de Natal</li><li>Brownie natalino</li>
+            <li>Alfajor</li><li>Mini chocotone</li><li>Cake pops</li><li>Copinhos de sobremesa</li>
+          </ol></article>
+          <article class="cat"><h3>Bolos e especiais</h3><ol>
+            <li>Bolo de frutas natalino</li><li>Bolo de chocolate com morango</li>
+            <li>Cheesecake de frutas vermelhas</li><li>Pavlova natalina</li><li>Cupcakes natalinos</li>
+          </ol></article>
+          <article class="cat"><h3>Salgados da ceia</h3><ol>
+            <li>Salpicão de frango</li><li>Farofa natalina</li><li>Arroz à grega</li>
+            <li>Empadão de frango</li><li>Frango assado natalino</li>
+          </ol></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pagamento">
+      <div class="wrap pay-grid">
+        <div>
+          <h2 style="color:var(--wine)">Por apenas R$ 9,99</h2>
+          <p class="muted">Um pagamento único pelo PDF completo. Sem mensalidade. O espaço ao lado é onde o checkout entra — ainda não cobra nada.</p>
+          <ul class="checks">
+            <li>30 receitas com ingredientes e modo de preparo</li>
+            <li>Dicas de apresentação, conservação e alergênicos</li>
+            <li>Guia para calcular custo, preço e kits de Natal</li>
+          </ul>
+        </div>
+        <form id="pedido">
+          <p style="margin:0;color:var(--forest);font-weight:600">Reservar meu acesso</p>
+          <p class="price" style="color:var(--wine)">R$ 9,99</p>
+          <label>Nome<input id="nome" name="nome" autocomplete="name" required /></label>
+          <label>E-mail para receber o PDF<input id="email" name="email" type="email" autocomplete="email" required /></label>
+          <div class="slot">
+            <strong style="color:var(--wine)">Espaço do pagamento</strong>
+            <p class="muted" style="margin:6px 0 0">Aqui entra o botão do Pix, cartão ou link da plataforma. Nada é cobrado nesta página ainda.</p>
+          </div>
+          <button class="btn full" type="submit">Continuar — R$ 9,99</button>
+          <p id="aviso" class="note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>Natal Delicioso — 30 receitas especiais para um Natal inesquecível.</footer>
+  <script>
+    document.getElementById("pedido").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var nome = document.getElementById("nome").value.trim();
+      var email = document.getElementById("email").value.trim();
+      var aviso = document.getElementById("aviso");
+      if (!nome || email.indexOf("@") < 0) {
+        aviso.textContent = "Preencha nome e um e-mail válido. O pagamento entra neste espaço depois.";
+        return;
+      }
+      aviso.textContent = nome + ", seu pedido ficou reservado neste navegador. O botão de pagamento será ligado aqui — ainda não há cobrança.";
+      try {
+        localStorage.setItem("natal-interesse", JSON.stringify({ nome: nome, email: email, em: Date.now() }));
+      } catch (err) {}
+    });
+  </script>
+</body>
+</html>

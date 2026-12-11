@@ -325,7 +325,7 @@ h3 {
   margin: 0.45rem 0;
 }
 
-.order-form {
+.order-box {
   background: color-mix(in srgb, var(--cream-deep) 75%, white);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -333,67 +333,138 @@ h3 {
   box-shadow: var(--shadow);
 }
 
-.order-form .label-title {
+.order-box .label-title {
   margin: 0;
   color: var(--forest);
   font-weight: 600;
 }
 
-.order-form .price {
+.order-box .price {
   color: var(--wine);
   margin-top: 0.35rem;
 }
 
-label {
-  display: block;
-  margin-top: 0.9rem;
-  font-size: 0.92rem;
+.secure-note {
+  margin: 1rem 0 1.25rem;
+  font-size: 0.95rem;
 }
 
-input {
-  width: 100%;
-  min-height: 2.75rem;
-  margin-top: 0.35rem;
-  padding: 0 0.85rem;
-  border-radius: 0.75rem;
-  border: 1px solid var(--line);
-  background: var(--cream);
-  font: inherit;
-  color: var(--ink);
+.fineprint {
+  margin: 1rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
 }
 
-input:focus {
-  outline: 2px solid color-mix(in srgb, var(--wine) 45%, transparent);
-  outline-offset: 1px;
-}
-
-.payment-slot {
-  margin-top: 1.15rem;
-  padding: 1rem;
-  border-radius: 0.85rem;
-  border: 1px dashed var(--gold);
-  background: var(--cream);
-}
-
-.payment-slot strong {
+.fineprint a {
   color: var(--wine);
-  display: block;
+  text-decoration: underline;
 }
 
-.payment-slot p {
-  margin: 0.4rem 0 0;
-  font-size: 0.92rem;
-}
-
-.status {
-  margin: 0.9rem 0 0;
-  font-size: 0.92rem;
+/* Reviews */
+.reviews h2 {
   color: var(--forest);
-  min-height: 1.3em;
+  font-size: clamp(1.5rem, 4vw, 1.9rem);
 }
 
-.status.is-error {
+.reviews .intro {
+  margin-top: 0.5rem;
+  max-width: 36rem;
+}
+
+.review-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.review-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.stars {
+  color: var(--gold);
+  letter-spacing: 0.08em;
+  font-size: 1rem;
+}
+
+.review-text {
+  margin: 0.75rem 0;
+  font-size: 0.98rem;
+}
+
+.review-author {
+  margin: 0;
+  font-weight: 600;
   color: var(--wine);
+  font-size: 0.92rem;
+}
+
+/* Legal pages */
+.legal {
+  padding-block: 2.5rem 3.5rem;
+}
+
+.legal h1 {
+  color: var(--wine);
+  font-size: clamp(1.75rem, 5vw, 2.4rem);
+}
+
+.legal h2 {
+  margin-top: 1.75rem;
+  color: var(--forest);
+  font-size: 1.2rem;
+}
+
+.legal p,
+.legal li {
+  color: var(--ink);
+  max-width: 42rem;
+}
+
+.legal ul {
+  padding-left: 1.2rem;
+}
+
+.legal a {
+  color: var(--wine);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 1rem 0;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+.legal table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  min-width: 28rem;
+}
+
+.legal th,
+.legal td {
+  text-align: left;
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.legal th {
+  background: var(--cream-deep);
+  color: var(--wine-deep);
+}
+
+.legal code {
+  font-size: 0.85em;
+  background: var(--cream-deep);
+  padding: 0.1em 0.35em;
+  border-radius: 0.25rem;
 }
 
 /* Footer */
@@ -405,6 +476,68 @@ input:focus {
   font-size: 0.9rem;
 }
 
+.footer-inner {
+  display: grid;
+  gap: 0.85rem;
+  justify-items: center;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  justify-content: center;
+}
+
+.footer-nav a {
+  color: var(--wine);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Cookie banner */
+.cookie-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+  padding: 1rem;
+  background: color-mix(in srgb, var(--wine-deep) 96%, black);
+  color: var(--cream);
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.cookie-inner {
+  width: min(100%, var(--max));
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cookie-inner p {
+  margin: 0;
+  flex: 1 1 16rem;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.cookie-inner a {
+  color: var(--gold-soft);
+}
+
+.cookie-banner .btn {
+  background: var(--gold);
+  color: var(--wine-deep);
+  flex: 0 0 auto;
+}
+
 /* Tablet */
 @media (min-width: 640px) {
   .cards {
@@ -413,6 +546,10 @@ input:focus {
 
   .cats {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .review-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 

@@ -1,53 +1,45 @@
 # Natal Delicioso — Página de vendas
 
-Landing page estática do e-book **Natal Delicioso** (+20 receitas especiais).
+Landing page estática do e-book **Natal Delicioso** (+20 receitas).
 
-## Conteúdo do repositório
+## Arquivos
 
 ```text
-index.html      ← página principal (obrigatória para GitHub Pages)
-css/styles.css  ← estilos responsivos
-js/main.js      ← validação do formulário
-README.md       ← este arquivo
+index.html         Página principal + avaliações + checkout Kiwify
+privacidade.html   Política de Privacidade
+cookies.html       Política de Cookies
+css/styles.css     Estilos responsivos
+js/main.js         Aviso de cookies (sem dados pessoais)
+README.md          Este arquivo
 ```
 
-## Como publicar no GitHub Pages
+## Pagamento (Kiwify)
 
-1. Crie um repositório no GitHub.
-2. Envie **todos** os arquivos desta pasta (mantenha a estrutura `css/` e `js/`).
-3. Em **Settings → Pages**:
-   - Source: **Deploy from a branch**
-   - Branch: `main` (ou `master`)
-   - Folder: `/ (root)`
-4. Salve e aguarde 1–2 minutos.
+Link oficial de checkout:
 
-O site ficará em:
+https://pay.kiwify.com.br/psh8Hmn
 
-`https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`
+O site **não coleta** nome, e-mail, cartão ou CPF. O visitante é enviado à Kiwify com `target="_blank"` e `rel="noopener noreferrer"`.
 
-### Evitar erro 404
+## Privacidade e cookies
 
-- O arquivo precisa se chamar **`index.html`** na raiz do repositório.
-- Não apague as pastas `css/` e `js/`.
-- Se o repositório for só para Pages, use a pasta raiz, não um subfolder.
+- Sem formulário próprio de dados pessoais
+- Sem banco de dados neste site
+- Apenas `localStorage` com a chave `nd_cookie_ok` (lembra que o aviso foi fechado)
+- Páginas legais: `/privacidade.html` e `/cookies.html`
 
-## Testar no computador
+## Publicar no GitHub Pages
 
-Abra o arquivo `index.html` no navegador, ou use um servidor local:
+1. Envie todos os arquivos mantendo a estrutura de pastas.
+2. **Settings → Pages** → branch `main`, pasta `/ (root)`.
+3. O arquivo principal deve ser `index.html` na raiz.
+
+URL típica: `https://SEU-USUARIO.github.io/NOME-DO-REPO/`
+
+## Testar localmente
+
+Abra `index.html` no navegador ou:
 
 ```bash
-# Python
 python3 -m http.server 8080
-
-# Node
-npx serve .
 ```
-
-## Personalizar o pagamento
-
-No `index.html`, procure o bloco com id `espaco-pagamento` e substitua pelo botão/link da sua plataforma (Pix, Hotmart, Kiwify, Mercado Pago etc.).
-
-## Preço e texto
-
-Valor atual: **R$ 9,99**  
-Oferta: **+20 receitas**

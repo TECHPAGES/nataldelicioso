@@ -1,43 +1,34 @@
 (function () {
   "use strict";
 
-  var form = document.getElementById("pedido");
-  if (!form) return;
+  var STORAGE_KEY = "nd_cookie_ok";
+  var banner = document.getElementById("cookie-banner");
+  var acceptBtn = document.getElementById("cookie-accept");
 
-  var nomeEl = document.getElementById("nome");
-  var emailEl = document.getElementById("email");
-  var statusEl = document.getElementById("aviso");
-
-  form.addEventListener("submit", function (event) {
-    event.preventDefault();
-
-    var nome = (nomeEl.value || "").trim();
-    var email = (emailEl.value || "").trim();
-
-    statusEl.classList.remove("is-error");
-
-    if (!nome || email.indexOf("@") < 1 || email.indexOf(".") < 3) {
-      statusEl.classList.add("is-error");
-      statusEl.textContent =
-        "Preencha nome e um e-mail válido. O pagamento entra neste espaço depois.";
-      return;
-    }
-
-    statusEl.textContent =
-      nome +
-      ", seu interesse foi registrado neste navegador. O botão de pagamento será ligado aqui — ainda não há cobrança.";
-
+  function hasConsent() {
     try {
-      localStorage.setItem(
-        "natal-interesse",
-        JSON.stringify({
-          nome: nome,
-          email: email,
-          em: Date.now(),
-        })
-      );
+      return window.localStorage.getItem(STORAGE_KEY) === "1";
     } catch (err) {
-      /* storage pode estar bloqueado */
+      return false;
     }
-  });
+  }
+
+  function saveConsent() {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, "1");
+    } catch (err) {
+      /* modo privado / storage bloqueado */
+    }
+  }
+
+  if (banner && !hasConsent()) {
+    banner.hidden = false;
+  }
+
+  if (acceptBtn) {
+    acceptBtn.addEventListener("click", function () {
+      saveConsent();
+      if (banner) banner.hidden = true;
+    });
+  }
 })();

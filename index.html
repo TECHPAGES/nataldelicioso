@@ -6,6 +6,7 @@
   <title>Natal Delicioso — +20 Receitas por R$ 9,99</title>
   <meta name="description" content="E-book Natal Delicioso: mais de 20 receitas especiais para a ceia, doces e encomendas. Por apenas R$ 9,99." />
   <meta name="theme-color" content="#6B2D3C" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta property="og:title" content="Natal Delicioso — +20 Receitas Especiais" />
   <meta property="og:description" content="Receitas natalinas práticas e completas. Por apenas R$ 9,99." />
   <meta property="og:type" content="website" />
@@ -38,10 +39,15 @@
               <p class="kicker">Por apenas</p>
               <p class="price">R$ 9,99</p>
             </div>
-            <a class="btn btn-gold" href="#pagamento">Quero o e-book</a>
+            <a
+              class="btn btn-gold"
+              href="https://pay.kiwify.com.br/psh8Hmn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Quero o e-book</a>
           </div>
           <p class="hero-note">
-            Arquivo PDF. Você recebe o livro depois da confirmação do pagamento.
+            Pagamento seguro pela Kiwify. O PDF é liberado após a confirmação.
           </p>
         </div>
         <aside class="panel">
@@ -128,52 +134,93 @@
       </div>
     </section>
 
+    <section class="section reviews" aria-label="Avaliações" id="avaliacoes">
+      <div class="wrap">
+        <h2>O que as pessoas estão dizendo</h2>
+        <p class="muted intro">Depoimentos de quem já preparou as receitas em casa e em encomendas.</p>
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="stars" aria-label="5 de 5">★★★★★</div>
+            <p class="review-text">“Fiz o pavê e o brigadeiro para a ceia. As medidas batem e o passo a passo é fácil de seguir.”</p>
+            <p class="review-author">Marina S.</p>
+          </article>
+          <article class="review-card">
+            <div class="stars" aria-label="5 de 5">★★★★★</div>
+            <p class="review-text">“Usei as dicas de kit e consegui organizar as encomendas sem desperdício. Valeu cada centavo.”</p>
+            <p class="review-author">Rafael T.</p>
+          </article>
+          <article class="review-card">
+            <div class="stars" aria-label="5 de 5">★★★★★</div>
+            <p class="review-text">“Comprei no celular, paguei na hora e o PDF chegou logo depois. Layout limpo e legível.”</p>
+            <p class="review-author">Camila R.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="pagamento" class="section pay" aria-label="Compra">
       <div class="wrap pay-grid">
         <div>
           <h2>Por apenas R$ 9,99</h2>
           <p class="muted">
-            Um pagamento único pelo PDF completo. Sem mensalidade. O espaço ao lado
-            é onde o checkout entra — ainda não cobra nada.
+            Pagamento único pelo PDF completo, processado com segurança pela
+            <strong>Kiwify</strong>. Este site não coleta cartão, CPF nem dados bancários.
           </p>
           <ul class="checks">
             <li>Mais de 20 receitas com ingredientes e modo de preparo</li>
             <li>Dicas de apresentação, conservação e alergênicos</li>
             <li>Guia para calcular custo, preço e kits de Natal</li>
+            <li>Checkout externo e criptografado (Kiwify)</li>
           </ul>
         </div>
 
-        <form id="pedido" class="order-form" novalidate>
-          <p class="label-title">Reservar meu acesso</p>
+        <div class="order-box">
+          <p class="label-title">Acesso imediato após o pagamento</p>
           <p class="price">R$ 9,99</p>
-
-          <label for="nome">
-            Nome
-            <input id="nome" name="nome" type="text" autocomplete="name" required />
-          </label>
-
-          <label for="email">
-            E-mail para receber o PDF
-            <input id="email" name="email" type="email" autocomplete="email" required />
-          </label>
-
-          <div class="payment-slot" id="espaco-pagamento">
-            <strong>Espaço do pagamento</strong>
-            <p class="muted">
-              Aqui entra o botão do Pix, cartão ou link da plataforma. Nada é cobrado nesta página ainda.
-            </p>
-          </div>
-
-          <button class="btn btn-full" type="submit">Continuar — R$ 9,99</button>
-          <p id="aviso" class="status" role="status" aria-live="polite"></p>
-        </form>
+          <p class="muted secure-note">
+            Você será redirecionado para a página oficial da Kiwify. Não armazenamos
+            nome, e-mail ou dados de pagamento neste site.
+          </p>
+          <a
+            class="btn btn-full"
+            href="https://pay.kiwify.com.br/psh8Hmn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Pagar com segurança — R$ 9,99</a>
+          <p class="fineprint">
+            Ao continuar, você acessa o ambiente de pagamento da Kiwify.
+            Veja também a
+            <a href="privacidade.html">Política de Privacidade</a>
+            e a
+            <a href="cookies.html">Política de Cookies</a>.
+          </p>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    Natal Delicioso — +20 receitas especiais para um Natal inesquecível.
+    <div class="wrap footer-inner">
+      <p>Natal Delicioso — +20 receitas especiais para um Natal inesquecível.</p>
+      <nav class="footer-nav" aria-label="Legal">
+        <a href="privacidade.html">Privacidade</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#pagamento">Comprar</a>
+      </nav>
+    </div>
   </footer>
+
+  <div id="cookie-banner" class="cookie-banner" hidden role="dialog" aria-live="polite" aria-label="Aviso de cookies">
+    <div class="cookie-inner">
+      <p>
+        Usamos apenas um registro local no seu navegador para lembrar se você aceitou
+        este aviso. Não usamos cookies de anúncio nem rastreamos você entre sites.
+        <a href="cookies.html">Saiba mais</a>
+      </p>
+      <button type="button" class="btn" id="cookie-accept">Entendi</button>
+    </div>
+  </div>
 
   <script src="js/main.js" defer></script>
 </body>
